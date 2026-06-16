@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.vercel/
+.env
+.env.local
+
+.claude/
+public/assets/Gemini_Generated_Image_*.png
